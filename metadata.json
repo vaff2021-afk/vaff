@@ -1,0 +1,6 @@
+{
+  "name": "VAFF.VN - Nền Tảng Đồng Hành Triệu Đơn",
+  "description": "Landing page giới thiệu hệ thống VAFF.VN - Kết nối doanh nghiệp và cộng tác viên bán hàng online với cơ chế game hóa (Gamification) đột phá.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
